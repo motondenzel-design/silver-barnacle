@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lion Facts</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="header-content">
+      <div class="lion-icon">🦁</div>
+      <h1>Lion Facts</h1>
+      <p class="subtitle">Discover the King of the Savanna</p>
+    </div>
+  </header>
+
+  <main>
+    <section class="intro">
+      <p>Lions (<em>Panthera leo</em>) are the second-largest wild cats in the world and are renowned for their strength, social behavior, and iconic roar. Explore fascinating facts below.</p>
+    </section>
+
+    <section class="fact-of-the-day">
+      <h2>Fact of the Day</h2>
+      <div class="fact-card featured" id="fact-of-the-day">
+        <p id="daily-fact-text"></p>
+      </div>
+      <button id="new-fact-btn">Show Another Fact</button>
+    </section>
+
+    <section class="categories">
+      <h2>Facts by Category</h2>
+      <div class="category-tabs">
+        <button class="tab active" data-category="all">All</button>
+        <button class="tab" data-category="biology">Biology</button>
+        <button class="tab" data-category="behavior">Behavior</button>
+        <button class="tab" data-category="habitat">Habitat</button>
+        <button class="tab" data-category="conservation">Conservation</button>
+      </div>
+      <div class="facts-grid" id="facts-grid"></div>
+    </section>
+  </main>
+
+  <footer>
+    <p>🦁 Lions are classified as <strong>Vulnerable</strong> on the IUCN Red List. Support lion conservation efforts worldwide.</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
