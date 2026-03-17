@@ -1,0 +1,214 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Georgia', serif;
+  background: #fdf6ec;
+  color: #2c1a0e;
+  line-height: 1.7;
+}
+
+/* Header */
+header {
+  background: linear-gradient(135deg, #b5500a 0%, #e8901a 50%, #f5c842 100%);
+  color: white;
+  text-align: center;
+  padding: 60px 20px;
+  position: relative;
+  overflow: hidden;
+}
+
+header::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  background: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%23ffffff' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+}
+
+.header-content {
+  position: relative;
+}
+
+.lion-icon {
+  font-size: 80px;
+  display: block;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 4px 8px rgba(0,0,0,0.3));
+}
+
+h1 {
+  font-size: 3rem;
+  letter-spacing: 2px;
+  text-shadow: 0 2px 6px rgba(0,0,0,0.3);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  opacity: 0.9;
+  margin-top: 8px;
+  font-style: italic;
+}
+
+/* Main */
+main {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+.intro {
+  text-align: center;
+  font-size: 1.05rem;
+  color: #5a3a1a;
+  margin-bottom: 48px;
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+/* Fact of the Day */
+.fact-of-the-day {
+  text-align: center;
+  margin-bottom: 56px;
+}
+
+.fact-of-the-day h2 {
+  font-size: 1.6rem;
+  margin-bottom: 16px;
+  color: #8b3a00;
+}
+
+.fact-card {
+  background: white;
+  border-radius: 16px;
+  padding: 28px 32px;
+  box-shadow: 0 4px 16px rgba(181, 80, 10, 0.12);
+  border-left: 5px solid #e8901a;
+  text-align: left;
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.fact-card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 24px rgba(181, 80, 10, 0.18);
+}
+
+.fact-card.featured {
+  border-left: none;
+  border-top: 5px solid #e8901a;
+  text-align: center;
+  font-size: 1.15rem;
+  background: linear-gradient(135deg, #fff8ee, #ffffff);
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+.fact-card .category-badge {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  padding: 3px 10px;
+  border-radius: 20px;
+  margin-bottom: 10px;
+}
+
+.badge-biology   { background: #d4edda; color: #155724; }
+.badge-behavior  { background: #fff3cd; color: #856404; }
+.badge-habitat   { background: #d1ecf1; color: #0c5460; }
+.badge-conservation { background: #f8d7da; color: #721c24; }
+
+#new-fact-btn {
+  background: #e8901a;
+  color: white;
+  border: none;
+  padding: 12px 28px;
+  border-radius: 30px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  font-family: inherit;
+  transition: background 0.2s, transform 0.1s;
+  box-shadow: 0 3px 10px rgba(232, 144, 26, 0.35);
+}
+
+#new-fact-btn:hover {
+  background: #c97010;
+  transform: scale(1.03);
+}
+
+/* Categories */
+.categories h2 {
+  font-size: 1.6rem;
+  color: #8b3a00;
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.category-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 32px;
+}
+
+.tab {
+  padding: 8px 22px;
+  border: 2px solid #e8901a;
+  background: transparent;
+  color: #b5500a;
+  border-radius: 24px;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.9rem;
+  transition: all 0.2s;
+}
+
+.tab:hover, .tab.active {
+  background: #e8901a;
+  color: white;
+}
+
+/* Facts Grid */
+.facts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 20px;
+}
+
+.fact-card p {
+  font-size: 0.97rem;
+}
+
+/* Footer */
+footer {
+  background: #2c1a0e;
+  color: #e8c88a;
+  text-align: center;
+  padding: 24px 20px;
+  font-size: 0.9rem;
+}
+
+footer strong {
+  color: #f5c842;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(12px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+.fact-card {
+  animation: fadeIn 0.35s ease both;
+}
+
+@media (max-width: 600px) {
+  h1 { font-size: 2rem; }
+  .lion-icon { font-size: 56px; }
+  .fact-card.featured { font-size: 1rem; }
+}
