@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog World - Breeds, Facts & More</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&#x1F436; Dog World</a>
+      <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="breeds.html">Breeds</a>
+        <a href="facts.html">Fun Facts</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Welcome to Dog World</h1>
+      <p>Discover amazing breeds, surprising facts, and everything you love about dogs.</p>
+      <a href="breeds.html" class="btn">Explore Breeds</a>
+      <a href="facts.html" class="btn btn-outline">Fun Facts</a>
+    </div>
+    <div class="hero-paw">&#x1F43E;</div>
+  </section>
+
+  <!-- QUICK STATS -->
+  <section class="stats-bar">
+    <div class="container stats-grid">
+      <div class="stat">
+        <span class="stat-num">340+</span>
+        <span class="stat-label">Recognized Breeds</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">900M</span>
+        <span class="stat-label">Dogs Worldwide</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">15,000</span>
+        <span class="stat-label">Years Domesticated</span>
+      </div>
+      <div class="stat">
+        <span class="stat-num">~100</span>
+        <span class="stat-label">Billion Neurons</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- FEATURED BREEDS -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Featured Breeds</h2>
+      <p class="section-sub">A quick look at some of the world's most popular dogs.</p>
+      <div class="breed-grid" id="featuredBreeds"></div>
+      <div class="center-link">
+        <a href="breeds.html" class="btn">See All Breeds</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FACT TEASER -->
+  <section class="section fact-teaser">
+    <div class="container">
+      <h2 class="section-title light">Did You Know?</h2>
+      <div class="fact-card-big" id="randomFact"></div>
+      <div class="center-link">
+        <a href="facts.html" class="btn btn-white">More Fun Facts</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="site-footer">
+    <div class="container">
+      <p>&#x1F436; Dog World &mdash; Celebrating dogs everywhere.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
