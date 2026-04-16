@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog Breeds - Dog World</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&#x1F436; Dog World</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="breeds.html" class="active">Breeds</a>
+        <a href="facts.html">Fun Facts</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Dog Breeds</h1>
+      <p>Explore breeds from around the world &mdash; filter by size, temperament, and group.</p>
+    </div>
+  </section>
+
+  <!-- FILTERS -->
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="small">Small</button>
+        <button class="filter-btn" data-filter="medium">Medium</button>
+        <button class="filter-btn" data-filter="large">Large</button>
+        <button class="filter-btn" data-filter="sporting">Sporting</button>
+        <button class="filter-btn" data-filter="herding">Herding</button>
+        <button class="filter-btn" data-filter="toy">Toy</button>
+        <button class="filter-btn" data-filter="working">Working</button>
+        <button class="filter-btn" data-filter="hound">Hound</button>
+        <button class="filter-btn" data-filter="terrier">Terrier</button>
+      </div>
+
+      <div class="breed-grid" id="breedsGrid"></div>
+    </div>
+  </section>
+
+  <!-- BREED MODAL -->
+  <div class="modal-overlay" id="breedModal">
+    <div class="modal">
+      <button class="modal-close" id="modalClose">&times;</button>
+      <div class="modal-body" id="modalBody"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&#x1F436; Dog World &mdash; Celebrating dogs everywhere.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="breeds.js"></script>
+</body>
+</html>

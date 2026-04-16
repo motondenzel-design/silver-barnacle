@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dog Facts - Dog World</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&#x1F436; Dog World</a>
+      <nav>
+        <a href="index.html">Home</a>
+        <a href="breeds.html">Breeds</a>
+        <a href="facts.html" class="active">Fun Facts</a>
+      </nav>
+    </div>
+  </header>
+
+  <section class="page-hero">
+    <div class="container">
+      <h1>Fun Dog Facts</h1>
+      <p>Surprising, heartwarming, and fascinating facts about man's best friend.</p>
+    </div>
+  </section>
+
+  <!-- CATEGORY TABS -->
+  <section class="section">
+    <div class="container">
+      <div class="filters">
+        <button class="filter-btn active" data-cat="all">All</button>
+        <button class="filter-btn" data-cat="biology">Biology</button>
+        <button class="filter-btn" data-cat="behavior">Behavior</button>
+        <button class="filter-btn" data-cat="history">History</button>
+        <button class="filter-btn" data-cat="senses">Senses</button>
+        <button class="filter-btn" data-cat="records">Records</button>
+      </div>
+
+      <div class="facts-grid" id="factsGrid"></div>
+    </div>
+  </section>
+
+  <!-- QUIZ SECTION -->
+  <section class="section fact-teaser">
+    <div class="container">
+      <h2 class="section-title light">Quick Quiz</h2>
+      <p style="color:#cde;text-align:center;margin-bottom:2rem;">Test your dog knowledge!</p>
+      <div class="quiz-box" id="quizBox"></div>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&#x1F436; Dog World &mdash; Celebrating dogs everywhere.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="facts.js"></script>
+</body>
+</html>
